@@ -1,0 +1,103 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    display: flex;             
+    justify-content: center;
+    align-items: center;
+    font-family: sans-serif;
+    background: linear-gradient(135deg, #4871e3, #0c307b);
+    background-repeat: no-repeat;
+    height: 100vh;
+    color: white;
+}
+
+.login-container {
+    width: 400px;
+    background: white;
+    color: #333;
+    padding: 2rem;
+    border-radius: 10px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    font-size: 0.9rem;
+}
+
+.login-container h1 {
+    font-size: 2rem;
+    margin-bottom: 1rem;
+    color: #3b5998;
+}
+
+.login-container p {
+    margin-bottom: 1.5rem;
+    color: #666;
+}
+
+.login-container input {
+    width: 100%;
+    padding: 0.8rem;
+    margin-bottom: 1rem;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+}
+
+.login-container input:focus {
+    outline: none;
+    border-color: #1a3671;
+    box-shadow: 0 0 5px rgba(33, 55, 103, 0.4);
+}
+
+.login-btn {
+    width: 100%;
+    padding: 0.8rem;
+    border: none;
+    font-size: 1rem;
+    background: #2e5ee1;
+    color: white;
+    cursor: pointer;
+    border-radius: 5px;
+    transition: background 0.3s ease; 
+}
+
+.login-btn:hover {
+    background: #3b5998;
+}
+
+.or {
+    margin: 1rem 0;
+    font-weight: bold;
+    color: #666;
+}
+
+.create-account-btn {
+    width: 100%;
+    padding: 0.8rem;
+    border: none;
+    font-size: 1rem;
+    background: #42b72a; 
+    color: white;
+    cursor: pointer;
+    border-radius: 5px;
+    transition: background 0.3s ease;
+}
+
+.create-account-btn:hover {
+    background: #36a420;
+}
+
+.forgot-password {
+    margin-top: 1rem;
+}
+
+.forgot-password a {
+    color: #1877f2; 
+    text-decoration: none;
+}
+
+.forgot-password a:hover {
+    text-decoration: underline;
+}
